@@ -1,0 +1,20 @@
+DevOps - It is the culture for practicings automation and more efficiency in collaboration with Developers and Operations team.
+         It overcomes the traditional deployment process with new automation strategies.
+
+CI vs CD - Continuous Integration and Continuous Delivery / Continuous Deployment.
+           Continuous Integration means Code is pushed from developer to Github and then pipeline starts.
+           Continuous Delivery means manual check is required onces the pipeline is completed and further sending 
+           it to production environment.
+           Continuous Deployment means code is automatically approved without manual check.
+
+7 server command - a) ---> whoami --- Server Username
+                   b) ---> mkdir --- Directory/folder creation
+                   c) ---> rm -f --- Delete file forcefully
+                   d) ---> touch --- Create a file.
+                   e) ---> grep --- to search specific element 
+                   f) ---> awk --- print column wise
+                   g) ---> tar -czf --- Compress the file
+
+Folder tree - It is the structure of directory and folders in it and among folders different files inside it.
+
+Pipeline - It is the process where the code moves from developer end to repository and then test are runned on different environment onces the code is approved then itis finalized and deployed on the environemnt.
